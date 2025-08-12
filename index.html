@@ -4,8 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="https://unpkg.com/lottie-web/build/player/lottie.min.js"></script>
 </head>
 <body>
     Index Page
+    <div id="jitter-animation" style="width:300px;height:300px;"></div>
+    <script>
+    lottie.loadAnimation({
+      container: document.getElementById('jitter-animation'),
+      renderer: 'svg',
+      loop: true,
+      autoplay: true,
+      path: 'https://github.com/ogdatalab/ogdatalab.github.io/blob/be28ebd888002bac969fbe4eb8bb35bfffe13281/Scene-1.json' // Path to your exported Jitter JSON file
+    });
+  </script>
 </body>
 </html>
